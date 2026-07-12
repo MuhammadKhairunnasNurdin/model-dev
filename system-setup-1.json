@@ -1,0 +1,14 @@
+{
+  "model_path": "training_model/model/Train-RiverWaste_yolo26s-dataset-v3/weights/best.pt",
+  "detection_treshold": 0.5,
+  "camera_source": "video/testing perhitungan manual.mp4",
+  "dist_coeffs": [
+    -0.644281113,
+    0.372875800,
+    -0.002035462,
+    -0.000529546,
+    -0.07368451
+  ],
+  "camera_distance": 170,
+  "snapshot_interval": 5
+}

@@ -1,0 +1,41 @@
+# Gambar (Image files)
+*.ai
+*.avif
+*.bmp
+*.eps
+*.gif
+*.heic
+*.ico
+*.jpeg
+*.jpg
+*.png
+*.psd
+*.svg
+*.tiff
+*.webp
+
+# Video (Video files)
+*.3gp
+*.avi
+*.flv
+*.m4v
+*.mkv
+*.mov
+*.mp4
+*.mpeg
+*.mpg
+*.ogv
+*.ts
+*.webm
+*.wmv
+
+# txt label
+*.txt
+
+# Environment Variables
+.env
+.env.*
+.env.local
+
+# idea setup
+./.idea

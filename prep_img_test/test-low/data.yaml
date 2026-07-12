@@ -1,0 +1,9 @@
+path: C:/Skirpsi/model-dev/prep_img_test/test-low
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: nonplastic
+  1: plastic
